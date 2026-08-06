@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="UTF-8">
+<title>ಶಿಕ್ಷಕರ ದಿನಾಚರಣೆ ಭಾಷಣಗಳು</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Tamma+2:wght@500;600;700;800&family=Noto+Sans+Kannada:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1a2e29;
+    --sub:#4a635d;
+    --accent:#0d3b36;
+    --accent2:#c9a227;
+    --paper:#fffdf8;
+    --border:#0d3b36;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    padding:30px 16px;
+    background:#eef2f0;
+    font-family:'Noto Sans Kannada','Baloo Tamma 2',sans-serif;
+    color:var(--ink);
+  }
+  .toolbar{
+    max-width:900px;
+    margin:0 auto 24px auto;
+    display:flex;
+    justify-content:center;
+  }
+  .print-btn{
+    background:var(--accent);
+    color:#fff;
+    border:none;
+    padding:12px 26px;
+    border-radius:10px;
+    font-family:inherit;
+    font-weight:700;
+    font-size:16px;
+    cursor:pointer;
+    box-shadow:0 6px 14px rgba(13,59,54,0.25);
+    display:flex;
+    align-items:center;
+    gap:8px;
+    transition:transform .2s ease;
+  }
+  .print-btn:hover{transform:translateY(-2px);}
+
+  .page-title{
+    max-width:900px;
+    margin:0 auto 30px auto;
+    text-align:center;
+  }
+  .page-title h1{
+    font-family:'Baloo Tamma 2',sans-serif;
+    font-size:32px;
+    font-weight:800;
+    color:var(--accent);
+    margin:0 0 6px 0;
+  }
+  .page-title p{
+    font-size:15px;
+    color:var(--sub);
+    margin:0;
+    letter-spacing:.5px;
+    text-transform:uppercase;
+    font-weight:600;
+  }
+
+  .speech-card{
+    max-width:900px;
+    margin:0 auto 40px auto;
+    background:var(--paper);
+    border:3px solid var(--border);
+    border-radius:22px;
+    padding:40px 44px;
+    position:relative;
+    box-shadow:0 12px 30px rgba(13,59,54,0.12);
+    page-break-inside:avoid;
+    page-break-after:always;
+  }
+  .speech-card::before{
+    content:"";
+    position:absolute;
+    inset:10px;
+    border:1px solid var(--accent2);
+    border-radius:14px;
+    pointer-events:none;
+  }
+  .speech-number{
+    position:absolute;
+    top:-22px;
+    left:36px;
+    background:var(--accent2);
+    color:var(--accent);
+    font-weight:800;
+    font-size:15px;
+    padding:6px 18px;
+    border-radius:20px;
+    border:2px solid var(--accent);
+    box-shadow:0 4px 10px rgba(0,0,0,0.15);
+  }
+  .speech-title{
+    font-family:'Baloo Tamma 2',sans-serif;
+    font-size:24px;
+    font-weight:700;
+    color:var(--accent);
+    text-align:center;
+    margin:10px 0 22px 0;
+    padding-bottom:16px;
+    border-bottom:2px dashed var(--accent2);
+  }
+  .speech-body p{
+    font-size:18px;
+    line-height:1.95;
+    color:var(--ink);
+    margin:0 0 18px 0;
+    text-align:justify;
+  }
+  .speech-body p:first-child{
+    font-weight:600;
+    color:var(--accent);
+  }
+  .speech-close{
+    text-align:center;
+    font-family:'Baloo Tamma 2',sans-serif;
+    font-weight:800;
+    font-size:20px;
+    color:var(--accent);
+    margin-top:24px;
+    padding-top:16px;
+    border-top:2px dashed var(--accent2);
+  }
+  .footer-note{
+    max-width:900px;
+    margin:0 auto;
+    text-align:center;
+    color:var(--sub);
+    font-size:13px;
+    padding-bottom:20px;
+  }
+
+  @media print{
+    body{background:#fff;padding:0;}
+    .toolbar{display:none;}
+    .page-title{margin-top:20px;}
+    .speech-card{
+      box-shadow:none;
+      margin:0 auto 0 auto;
+      border-width:2.5px;
+    }
+    .footer-note{display:none;}
+  }
+  @page{
+    size:A4;
+    margin:14mm;
+  }
+</style>
+</head>
+<body>
+
+  <div class="toolbar">
+    <button class="print-btn" onclick="window.print()">🖨️ ಪ್ರಿಂಟ್ ತೆಗೆದುಕೊಳ್ಳಿ</button>
+  </div>
+
+  <div class="page-title">
+    <h1>📚 ಶಿಕ್ಷಕರ ದಿನಾಚರಣೆ ಭಾಷಣಗಳು</h1>
+    <p>ಸೆಪ್ಟೆಂಬರ್ 5 - ವಿಶೇಷ ಸಂಗ್ರಹ</p>
+  </div>
+
+  <div class="speech-card">
+    <div class="speech-number">ಭಾಷಣ 1</div>
+    <div class="speech-title">ಡಾ. ಸರ್ವಪಲ್ಲಿ ರಾಧಾಕೃಷ್ಣನ್ ಅವರ ಆದರ್ಶಗಳು ಮತ್ತು ಶಿಕ್ಷಕ ವೃತ್ತಿಯ ಮಹತ್ವ</div>
+    <div class="speech-body">
+      <p>ಗೌರವಾನ್ವಿತ ಮುಖ್ಯೋಪಾಧ್ಯಾಯರೇ, ನನ್ನೆಲ್ಲಾ ಸಹೋದ್ಯೋಗಿ ಮಿತ್ರರೇ ಮತ್ತು ನನ್ನ ಪ್ರೀತಿಯ ವಿದ್ಯಾರ್ಥಿ ವಿದ್ಯಾರ್ಥಿನಿಯರೇ, ಎಲ್ಲರಿಗೂ ಶಿಕ್ಷಕರ ದಿನಾಚರಣೆಯ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು.</p>
+      <p>ಇವತ್ತು ಸೆಪ್ಟೆಂಬರ್ 5. ಭಾರತದ ಮಾಜಿ ರಾಷ್ಟ್ರಪತಿ, ಮಹಾನ್ ತತ್ವಜ್ಞಾನಿ ಮತ್ತು ಆದರ್ಶ ಶಿಕ್ಷಕರಾದ ಡಾ. ಸರ್ವಪಲ್ಲಿ ರಾಧಾಕೃಷ್ಣನ್ ಅವರ ಜನ್ಮದಿನವನ್ನು ನಾವು 'ಶಿಕ್ಷಕರ ದಿನಾಚರಣೆ'ಯಾಗಿ ಆಚರಿಸುತ್ತಿದ್ದೇವೆ. ತಮ್ಮ ಜನ್ಮದಿನವನ್ನು ವೈಯಕ್ತಿಕವಾಗಿ ಆಚರಿಸಿಕೊಳ್ಳುವ ಬದಲು, ದೇಶದ ಶಿಕ್ಷಕರಿಗೆ ಸಮರ್ಪಿಸಬೇಕೆಂದು ಅವರು ಬಯಸಿದ್ದು ಅವರ ನಿಸ್ವಾರ್ಥ ಮನೋಭಾವಕ್ಕೆ ಸಾಕ್ಷಿಯಾಗಿದೆ.</p>
+      <p>ಶಿಕ್ಷಕ ವೃತ್ತಿ ಕೇವಲ ಒಂದು ಉದ್ಯೋಗವಲ್ಲ, ಅದೊಂದು ಪವಿತ್ರ ಜವಾಬ್ದಾರಿ. ಸಮಾಜದ ಕತ್ತಲನ್ನು ಹೋಗಲಾಡಿಸಿ ಜ್ಞಾನದ ಬೆಳಕನ್ನು ಮೂಡಿಸುವ ಶಕ್ತಿ ಇರುವುದು ಕೇವಲ ಗುರುವಿಗೆ ಮಾತ್ರ. ಶಿಲ್ಪಿಯೊಬ್ಬ ಕಲ್ಲನ್ನು ಸುಂದರ ಮೂರ್ತಿಯಾಗಿ ಕೆತ್ತುವಂತೆ, ಶಿಕ್ಷಕನು ಕಚ್ಚಾ ಮಣ್ಣಿನಂತಿರುವ ವಿದ್ಯಾರ್ಥಿಯನ್ನು ಉತ್ತಮ ಪ್ರಜೆಯನ್ನಾಗಿ ರೂಪಿಸುತ್ತಾನೆ.</p>
+      <p>ಶಿಕ್ಷಕರಾದ ನಾವು ವಿದ್ಯಾರ್ಥಿಗಳಲ್ಲಿ ನೈತಿಕತೆ, ಮಾನವೀಯತೆ ಮತ್ತು ಜ್ಞಾನದ ದಾಪನ್ನು ಬೆಳೆಸಬೇಕು. ಈ ವಿಶೇಷ ದಿನದಂದು ನಾವೆಲ್ಲರೂ ನಮ್ಮ ವೃತ್ತಿಗೆ ಬದ್ಧರಾಗಿರಲು ಮತ್ತು ಮಕ್ಕಳ ಉಜ್ವಲ ಭವಿಷ್ಯಕ್ಕಾಗಿ ಶ್ರಮಿಸಲು ಪ್ರತಿಜ್ಞೆ ಮಾಡೋಣ.</p>
+    </div>
+    <div class="speech-close">ಜೈ ಹಿಂದ್, ಜೈ ಭಾರತ!</div>
+  </div>
+
+  <div class="speech-card">
+    <div class="speech-number">ಭಾಷಣ 2</div>
+    <div class="speech-title">ಗುರು-ಶಿಷ್ಯ ಪರಂಪರೆ ಮತ್ತು ಬದಲಾಗುತ್ತಿರುವ ಶಿಕ್ಷಣ ವ್ಯವಸ್ಥೆ</div>
+    <div class="speech-body">
+      <p>ವೇದಿಕೆಯಲ್ಲಿರುವ ಗಣ್ಯರೆ, ಹಿರಿಯ ಗುರುಗಳೇ ಮತ್ತು ನನ್ನ ಮುದ್ದು ವಿದ್ಯಾರ್ಥಿಗಳೇ, ನಿಮ್ಮೆಲ್ಲರಿಗೂ ಶಿಕ್ಷಕರ ದಿನಾಚರಣೆಯ ಶುಭಾಶಯಗಳು.</p>
+      <p>ನಮ್ಮ ಭಾರತೀಯ ಸಂಸ್ಕೃತಿಯಲ್ಲಿ ಗುರುಗಳಿಗೆ ದೇವಸ್ಥಾನದ ಸ್ಥಾನಮಾನ ನೀಡಲಾಗಿದೆ. "ಗುರು ಬ್ರಹ್ಮ ಗುರು ವಿಷ್ಣು ಗುರುದೇವೋ ಮಹೇಶ್ವರಃ" ಎಂಬಂತೆ ಗುರುವೇ ಸೃಷ್ಟಿ, ಸ್ಥಿತಿ ಮತ್ತು ಲಯಕರ್ತ ಎಂದು ಪರಿಗಣಿಸಲಾಗಿದೆ. ಪ್ರಾಚೀನ ಕಾಲದ ಗುರೂಜಿಗಳ ಕಾಲದಿಂದ ಹಿಡಿದು ಇಂದಿನ ಆಧುನಿಕ ಡಿಜಿಟಲ್ ಯುಗದವರೆಗೆ ಗುರು-ಶಿಷ್ಯರ ಸಂಬಂಧ ಬದಲಾಗಿದೆ ಆದರೆ ಅದರ ಮೌಲ್ಯ ಎಂದೆಂದಿಗೂ ಕಮ್ಮಿಯಾಗಿಲ್ಲ.</p>
+      <p>ಇಂದಿನ ತಂತ್ರಜ್ಞಾನ ಯುಗದಲ್ಲಿ ಗೂಗಲ್ ಅಥವಾ ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ (AI) ನಮಗೆ ಬೇಕಾದ ಮಾಹಿತಿಯನ್ನು ಕ್ಷಣಾರ್ಧದಲ್ಲಿ ನೀಡಬಹುದು. ಆದರೆ, ಸರಿಯಾದ ದಾರಿ ಯಾವುದು, ತಪ್ಪು ಯಾವುದು ಎಂಬ ವಿವೇಚನಾ ಶಕ್ತಿಯನ್ನು, ನೈತಿಕ ಮೌಲ್ಯಗಳನ್ನು ಕೇವಲ ಗುರು ಮಾತ್ರ ಕಲಿಸಲು ಸಾಧ್ಯ. ಇನ್ಫರ್ಮೇಷನ್ (ಮಾಹಿತಿ) ಕೊಡುವುದು ಯಂತ್ರವಾದರೆ, ಫಾರ್ಮೇಷನ್ (ವ್ಯಕ್ತಿತ್ವ ರೂಪಿಸುವುದು) ಮಾಡುವುದು ಶಿಕ್ಷಕ.</p>
+      <p>ಆದ್ದರಿಂದ, ಶಿಕ್ಷಕರಾದ ನಾವು ಕೇವಲ ಪಠ್ಯಕ್ರಮ ಮುಗಿಸುವುದಷ್ಟೇ ಅಲ್ಲದೆ, ಮಕ್ಕಳೊಂದಿಗೆ ಭಾವನಾತ್ಮಕ ಬಂಧವನ್ನು ಬೆಳೆಸಿಕೊಂಡು ಅವರ ಸರ್ವೋತ್ತಮ ಬೆಳವಣಿಗೆಗೆ ಮಾರ್ಗದರ್ಶಕರಾಗೋಣ.</p>
+    </div>
+    <div class="speech-close">ಗುರುಗಳಿಗೆ ನಮಸ್ಕಾರ!</div>
+  </div>
+
+  <div class="speech-card">
+    <div class="speech-number">ಭಾಷಣ 3</div>
+    <div class="speech-title">ವ್ಯಕ್ತಿ ನಿರ್ಮಾಣದಿಂದ ರಾಷ್ಟ್ರ ನಿರ್ಮಾಣ: ಶಿಕ್ಷಕರ ಪಾತ್ರ</div>
+    <div class="speech-body">
+      <p>ಗೌರವಾನ್ವಿತ ಅತಿಥಿಗಳೇ ಮತ್ತು ನನ್ನ ಪ್ರೀತಿಯ ಸಹೋದ್ಯೋಗಿಗಳೇ, ಎಲ್ಲರಿಗೂ ನಮಸ್ಕಾರ.</p>
+      <p>ಇಂದು ನಾವು ಶಿಕ್ಷಕರ ದಿನಾಚರಣೆಯನ್ನು ಸಂಭ್ರಮದಿಂದ ಆಚರಿಸುತ್ತಿರುವುದು ಕೇವಲ ಒಂದು ಸಂಪ್ರದಾಯವಲ್ಲ; ಬದಲಿಗೆ ಸಮಾಜ ರೂಪಿಸುವಲ್ಲಿ ಶಿಕ್ಷಕರ ಮಹತ್ವದ ಕೊಡುಗೆಯನ್ನು ಸ್ಮರಿಸುವ ದಿನ. ಒಂದು ದೇಶದ ಪ್ರಗತಿ ಆ ದೇಶದ ಕಾರ್ಖಾನೆಗಳು ಅಥವಾ ಕಟ್ಟಡಗಳ ಮೇಲೆ ನಿಂತಿಲ್ಲ, ಬದಲಿಗೆ ಆ ದೇಶದ ತರಗತಿಗಳಲ್ಲಿ ಕುಳಿತಿರುವ ವಿದ್ಯಾರ್ಥಿಗಳ ಮೇಲೆ ಮತ್ತು ಅವರನ್ನು ತಿದ್ದಿ ತೀಡುವ ಶಿಕ್ಷಕರ ಮೇಲೆ ನಿಂತಿದೆ.</p>
+      <p>ಡಾ. ಸರ್ವಪಲ್ಲಿ ರಾಧಾಕೃಷ್ಣನ್ ಅವರು ಹೇಳಿದಂತೆ, "ನಿಜವಾದ ಶಿಕ್ಷಕರೆಂದರೆ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಕೇವಲ ಸಂಗತಿಗಳನ್ನು ಕಂಠಪಾಠ ಮಾಡಿಸುವವರಲ್ಲ, ಬದಲಿಗೆ ಭವಿಷ್ಯದ ಸವಾಲುಗಳನ್ನು ಎದುರಿಸಲು ಅವರನ್ನು ಸಜ್ಜುಗೊಳಿಸುವವರು." ತರಗತಿಯ ಒಳಗೆ ಒಬ್ಬ ಶಿಕ್ಷಕ ಎಸಗುವ ಸಣ್ಣ ಒಳ್ಳೆಯ ಪ್ರಭಾವವು ನಾಳಿನ ಇಡೀ ಸಮಾಜದ ಮುಖವನ್ನೇ ಬದಲಾಯಿಸಬಲ್ಲದು.</p>
+      <p>ಮಕ್ಕಳೇ, ನಿಮ್ಮಲ್ಲಿರುವ ಪ್ರತಿಭೆಯನ್ನು ಗುರುತಿಸಿ ಅದನ್ನು ಹೊರಹಾಕಲು ನಿರಂತರವಾಗಿ ಶ್ರಮಿಸುವವರು ನಿಮ್ಮ ಶಿಕ್ಷಕರು. ಅವರಿಗೆ ಗೌರವ ನೀಡುವುದು ನಿಮ್ಮ ಆದ್ಯ ಕರ್ತವ್ಯ.</p>
+    </div>
+    <div class="speech-close">ಎಲ್ಲಾ ಗುರುಗಳಿಗೆ ವಂದನೆಗಳು!</div>
+  </div>
+
+  <div class="speech-card">
+    <div class="speech-number">ಭಾಷಣ 4</div>
+    <div class="speech-title">ಒಬ್ಬ ಉತ್ತಮ ಶಿಕ್ಷಕನ ಜವಾಬ್ದಾರಿಗಳು ಮತ್ತು ಸವಾಲುಗಳು</div>
+    <div class="speech-body">
+      <p>ಸಭೆಯಲ್ಲಿರುವ ಹಿರಿಯರೆ ಹಾಗೂ ನನ್ನ ಮುದ್ದು ಮಕ್ಕಳೇ, ಇಂದಿನ ಈ ವಿಶೇಷ ದಿನದ ಶುಭಾಶಯಗಳು.</p>
+      <p>ಶಿಕ್ಷಕ ವೃತ್ತಿ ಎನ್ನುವುದು ಮುಳ್ಳಿನ ಹಾದಿಯಿದ್ದಂತೆ ಆದರೆ ಸುಂದರವಾದ ಹೂವುಗಳನ್ನು ಅರಳಿಸುವ ಜಾದೂ ಅದಕ್ಕಿದೆ. ಇಂದಿನ ಆಧುನಿಕ ಸಮಾಜದಲ್ಲಿ ಶಿಕ್ಷಕರು ಹತ್ತು ಹಲವು ಸವಾಲುಗಳನ್ನು ಎದುರಿಸಬೇಕಾಗಿದೆ. ಕೇವಲ ಅಕಾಡೆಮಿಕ್ ಅಂಕಗಳ ಹಿಂದೆ ಓಡುವ ಇಂದಿನ ಸ್ಪರ್ಧಾತ್ಮಕ ಜಗತ್ತಿನಲ್ಲಿ ಮಕ್ಕಳ ಮೇಲಿನ ಮಾನಸಿಕ ಒತ್ತಡವನ್ನು ಕಡಿಮೆ ಮಾಡಿ, ಅವರಲ್ಲಿ ಸೃಜನಶೀಲತೆಯನ್ನು ಮೂಡಿಸುವುದು ಇಂದಿನ ಶಿಕ್ಷಕರ ದೊಡ್ಡ ಸವಾಲಾಗಿದೆ.</p>
+      <p>ಆದರೆ, ಎಂತಹ ಸವಾಲುಗಳೇ ಬರಲಿ, ಒಬ್ಬ ನಿಜವಾದ ಶಿಕ್ಷಕ ತನ್ನ ವಿದ್ಯಾರ್ಥಿಯ ಯಶಸ್ಸಿನಲ್ಲಿ ತನ್ನ ಖುಷಿಯನ್ನು ಕಾಣುತ್ತಾನೆ. ವಿದ್ಯಾರ್ಥಿಯ ಮುಖದಲ್ಲಿ ಮೂಡುವ ಗೆಲುವು ಮತ್ತು ಪ್ರಗತಿಯೇ ಶಿಕ್ಷಕನಿಗೆ ಸಿಗುವ ಅತಿ ದೊಡ್ಡ ಪ್ರಶಸ್ತಿ ಮತ್ತು ಸಂಭಾವನೆ.</p>
+      <p>ಈ ದಿನದಂದು, ನಾವು ನಮ್ಮ ಬೋಧನಾ ಶೈಲಿಯನ್ನು ಕಾಲಕ್ಕೆ ತಕ್ಕಂತೆ ಬದಲಾಯಿಸಿಕೊಂಡು, ಮಕ್ಕಳಿಗೆ ಪ್ರೀತಿಯಿಂದ ಮಾರ್ಗದರ್ಶನ ನೀಡುವ ಮೂಲಕ ಅತ್ಯುತ್ತಮ ಶಿಕ್ಷಕರಾಗೋಣ ಎಂದು ಸಂಕಲ್ಪ ಮಾಡೋಣ.</p>
+    </div>
+    <div class="speech-close">ಶುಭವಾಗಲಿ!</div>
+  </div>
+
+  <div class="speech-card" style="page-break-after:auto;">
+    <div class="speech-number">ಭಾಷಣ 5</div>
+    <div class="speech-title">ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಗುರುವಿನ ಮಹತ್ವ ಮತ್ತು ಕೃತಜ್ಞತಾಭಾವ</div>
+    <div class="speech-body">
+      <p>ವೇದಿಕೆಯಲ್ಲಿರುವ ಗಣ್ಯರೇ ಮತ್ತು ನನ್ನೆಲ್ಲಾ ಆತ್ಮೀಯ ವಿದ್ಯಾರ್ಥಿ ಮಿತ್ರರೇ, ಎಲ್ಲರಿಗೂ ಶಿಕ್ಷಕರ ದಿನಾಚರಣೆಯ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು.</p>
+      <p>ಇಂದು ವಿದ್ಯಾರ್ಥಿಗಳು ತಮ್ಮ ಶಿಕ್ಷಕರನ್ನು ಗೌರವಿಸುವ, ಕೃತಜ್ಞತೆ ಸಲ್ಲಿಸುವ ಸುಂದರ ದಿನ. ಅಕ್ಷರಾಭ್ಯಾಸದಿಂದ ಹಿಡಿದು ಬದುಕಿನ ಪಾಠಗಳವರೆಗೆ ನಮ್ಮ ಕೈ ಹಿಡಿದು ನಡೆಸುವವರು ಶಿಕ್ಷಕರು. ತಂದೆ-ತಾಯಿ ನಮಗೆ ಜನ್ಮ ನೀಡಿದರೆ, ಆ ಜನ್ಮಕ್ಕೆ ಸಾರ್ಥಕತೆಯನ್ನು ಮತ್ತು ಬದುಕಿಗೆ ದಾರಿಯನ್ನು ತೋರಿಸುವವರು ಗುರುಗಳು.</p>
+      <p>ಮಕ್ಕಳೇ, ನಿಮ್ಮ ಜೀವನದಲ್ಲಿ ನೀವು ಎಷ್ಟೇ ದೊಡ್ಡ ಸಾಧನೆ ಮಾಡಬಹುದು, ಉನ್ನತ ಹುದ್ದೆಗಳನ್ನು ಅಲಂಕರಿಸಬಹುದು. ಆದರೆ ನಿಮ್ಮನ್ನು ಈ ಹಂತಕ್ಕೆ ತಂದು ನಿಲ್ಲಿಸಿದ ನಿಮ್ಮ ಗುರುಗಳನ್ನು ಮತ್ತು ಪೋಷಕರನ್ನು ಎಂದಿಗೂ ಮರೆಯಬಾರದು. ವಿನಮ್ರತೆ ಮತ್ತು ಕೃತಜ್ಞತಾಭಾವವೇ ನಿಮ್ಮ ಯಶಸ್ಸಿನ ಮೆಟ್ಟಿಲುಗಳು.</p>
+      <p>ಬನ್ನಿ, ಈ ದಿನದಂದು ನಮ್ಮ ಎಲ್ಲಾ ಗುರುಗಳಿಗೆ ಮನಪೂರ್ವಕವಾಗಿ ನಮಸ್ಕರಿಸೋಣ ಮತ್ತು ಅವರು ತೋರಿದ ಹಾದಿಯಲ್ಲಿ ಸಾಗಿ ದೇಶದ ಕೀರ್ತಿಯನ್ನು ಹೆಚ್ಚಿಸೋಣ.</p>
+    </div>
+    <div class="speech-close">ಎಲ್ಲರಿಗೂ ಧನ್ಯವಾದಗಳು!</div>
+  </div>
+
+  <div class="footer-note">ಪ್ರತಿ ಭಾಷಣವೂ ಪ್ರಿಂಟ್ ಮಾಡಿದಾಗ ಪ್ರತ್ಯೇಕ ಪುಟದಲ್ಲಿ ಮೂಡುತ್ತದೆ</div>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<head>
+    <meta charset="UTF-8">
+    <!-- ಇದು ಮೊಬೈಲ್‌ನಲ್ಲಿಯೂ ಡೆಸ್ಕ್‌ಟಾಪ್ ವ್ಯೂ ಬರುವುದನ್ನು ಖಚಿತಪಡಿಸುತ್ತದೆ -->
+    <meta name="viewport" content="width=1200, initial-scale=1.0">
+    <title>ನಿಮ್ಮ ಪೇಜ್ ಶೀರ್ಷಿಕೆ</title>
+</head>
+
+
+
+
+
+
+
+
+
+
+
+<style>
+@media print{
+  .no-print{
+    display:none !important;
+  }
+}
+</style>
+
+<div class="no-print" style="text-align:center;margin:15px 0;">
+  <a href="https://bilingualmediumschools.blogspot.com/2026/04/home-page.html"
+     target="_blank"
+     style="display:inline-block;
+            background:#1565c0;
+            color:#fff;
+            text-decoration:none;
+            padding:10px 18px;
+            border-radius:8px;
+            font-weight:bold;
+            font-size:16px;">
+<br> ರಚನೆ: ಮನೋಹರ್ ಆರ್‌ ಕೆ.ಜಿ.ಎಫ್<br>
+    🌐 School Resource Centre – Click Here to Visit
+  </a>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
